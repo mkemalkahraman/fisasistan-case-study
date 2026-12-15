@@ -46,6 +46,7 @@ p { margin: 0 0 14px; max-width: 62ch; }
 .shots .phone.one { width: min(72%, 290px); }
 .shots.three .phone { width: 31%; }
 ul.points { margin: 14px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+ul.points + .note { margin-top: 18px; }
 ul.points li { padding-left: 22px; position: relative; max-width: 56ch; }
 ul.points li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 10px; height: 2px; background: var(--accent); }
 
