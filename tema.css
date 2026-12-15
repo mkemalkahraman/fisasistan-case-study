@@ -1,0 +1,8 @@
+/* FişAsistan: uygulamadaki mor-mavi zemin. Masraf'ın yeşilinden ayrılır. Yalnız bu dosya projeye özeldir. */
+:root {
+  --bg: #f0f0f8; --surface: #ffffff; --ink: #19182b; --muted: #5c5b74; --line: #dcdbea; --accent: #5446c4; --accent-soft: #e7e4fb; --phone: #cdcce0; --shadow: 0 20px 44px -20px rgba(30, 27, 75, 0.4);
+  --radius: 14px; --radius-chip: 999px; --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif; --display-weight: 800; --body: "DM Sans", "Segoe UI", system-ui, sans-serif; --mono: "DM Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111019; --surface: #1a1926; --ink: #ecebf7; --muted: #a9a7c0; --line: #2e2c40; --accent: #aba0ff; --accent-soft: #28244a; --phone: #35334a; --shadow: 0 20px 44px -20px rgba(0, 0, 0, 0.75); color-scheme: dark; }
+}
